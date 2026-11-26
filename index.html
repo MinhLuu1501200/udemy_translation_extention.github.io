@@ -125,7 +125,30 @@
     Runs a small content script on web pages to support text selection and the translate bubble. The script supports the selection-translation feature; selected text is sent to the translation service only when you explicitly request a translation. The Extension does not send entire page contents for this feature.
   </div>
 
-  <h2>4. Storage and Synchronization</h2>
+  <h2>4. Why the Extension Needs Access to All Websites</h2>
+  <p>
+    The Extension includes a cross-website text-translation feature. Users can
+    select text on a webpage and use the Extension's translation bubble without
+    having to open the Extension on each individual website. To make this feature
+    available on arbitrary websites, the content script needs to be permitted to
+    run on those pages; this is why the Extension requests the <code>&lt;all_urls&gt;</code>
+    host access.
+  </p>
+  <p>
+    The content script is used to detect text-selection interactions and display
+    the translation interface. It may access the text currently selected by the
+    user in the page so that the requested translation can be prepared. The
+    Extension does not send whole-page content or automatically submit page text
+    for translation. A selected text passage is sent to Google Translate only
+    after the user explicitly chooses a translation action.
+  </p>
+  <p>
+    This permission is used to provide the advertised selection-translation
+    feature across websites, not to monitor browsing activity or collect browsing
+    history. The Extension does not use this access for advertising.
+  </p>
+
+  <h2>5. Storage and Synchronization</h2>
   <p>
     The <code>storage</code> permission is used to save Extension settings locally
     with <code>chrome.storage.local</code>. If available and enabled, the Extension
@@ -139,7 +162,7 @@
     Extension. The Extension does not store passwords or payment data.
   </p>
 
-  <h2>5. Third-Party Services</h2>
+  <h2>6. Third-Party Services</h2>
   <p>
     Some features communicate with services operated by third parties:
   </p>
@@ -154,7 +177,7 @@
     for details about their handling of requests and associated technical data.
   </p>
 
-  <h2>6. Sharing and Sale of Information</h2>
+  <h2>7. Sharing and Sale of Information</h2>
   <p>
     The Extension does not sell your personal information. It sends only the
     information needed for a feature to the relevant service described in this
@@ -162,7 +185,7 @@
     for advertising, credit assessment, or lending purposes.
   </p>
 
-  <h2>7. Data Retention and Deletion</h2>
+  <h2>8. Data Retention and Deletion</h2>
   <p>
     Extension preferences remain in Chrome storage until you change or delete
     them, remove the Extension, or clear the relevant Chrome browsing data or
@@ -172,7 +195,7 @@
     consult their respective privacy information.
   </p>
 
-  <h2>8. Security</h2>
+  <h2>9. Security</h2>
   <p>
     The Extension uses Chrome's extension storage facilities for its preferences
     and communicates with the services required for the features you request.
@@ -181,24 +204,24 @@
     to extensions.
   </p>
 
-  <h2>9. Children's Privacy</h2>
+  <h2>10. Children's Privacy</h2>
   <p>
     The Extension is a browser utility and is not specifically directed at
     children. It does not knowingly request children's personal information.
   </p>
 
-  <h2>10. Changes to This Policy</h2>
+  <h2>11. Changes to This Policy</h2>
   <p>
     This Policy may be updated if the Extension's functionality, permissions, or
     data practices change. The revised version will be published at this URL,
     with an updated “Last updated” date.
   </p>
 
-  <h2>11. Contact</h2>
+  <h2>12. Contact</h2>
   <p>
     If you have questions or requests about this Privacy Policy or the
     Extension's data practices, contact the developer at:
-    <strong>jamminh23@gmail.com</strong>.
+    <strong>[Replace with your support email address]</strong>.
   </p>
 
   <footer>
